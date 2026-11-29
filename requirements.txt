@@ -1,0 +1,6 @@
+dash
+openpyxl
+pandas
+plotly
+scikit-learn
+scipy
